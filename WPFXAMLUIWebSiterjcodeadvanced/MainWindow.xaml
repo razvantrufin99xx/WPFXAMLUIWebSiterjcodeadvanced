@@ -1,0 +1,88 @@
+﻿<Window x:Class="WPFXAMLUIWebSiterjcodeadvanced.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFXAMLUIWebSiterjcodeadvanced"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="850" Width="1200">
+    <Grid>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,75,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,144,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="0,214,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,282,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,351,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,86,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,155,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,225,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,293,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,362,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Label Content="Home" HorizontalAlignment="Left" Margin="68,97,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Products" HorizontalAlignment="Left" Margin="68,166,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Services" HorizontalAlignment="Left" Margin="68,231,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Store" HorizontalAlignment="Left" Margin="68,304,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Help" HorizontalAlignment="Left" Margin="68,373,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="D" HorizontalAlignment="Left" Margin="10,86,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="K" HorizontalAlignment="Left" Margin="9,155,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="H" HorizontalAlignment="Left" Margin="10,226,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="G" HorizontalAlignment="Left" Margin="10,293,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="F" HorizontalAlignment="Left" Margin="9,362,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Rectangle HorizontalAlignment="Left" Height="74" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="15,16,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Label Content="Code Advance" HorizontalAlignment="Left" Margin="60,27,0,0" VerticalAlignment="Top" Width="90" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="M" HorizontalAlignment="Left" Margin="15,16,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Rectangle HorizontalAlignment="Left" Height="404" Margin="0,420,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="181,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="182,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="209,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="T" HorizontalAlignment="Left" Margin="226,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="198,86,0,0" VerticalAlignment="Top" Width="125" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="349,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="350,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="377,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="y" HorizontalAlignment="Left" Margin="394,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="366,86,0,0" VerticalAlignment="Top" Width="125" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="520,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="521,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="548,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="u" HorizontalAlignment="Left" Margin="565,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="537,86,0,0" VerticalAlignment="Top" Width="125" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="688,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="689,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="716,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="i" HorizontalAlignment="Left" Margin="733,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="705,86,0,0" VerticalAlignment="Top" Width="125" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Label Content="q" HorizontalAlignment="Left" Margin="0,720,0,0" VerticalAlignment="Top" Foreground="Black" FontWeight="Bold" FontFamily="Webdings" Height="73" Width="78" FontSize="72" Background="{x:Null}"/>
+        <Label Content="Manager &#xD;&#xA;of Store:&#xD;&#xA;A. Google " HorizontalAlignment="Left" Margin="73,732,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="Black" FontWeight="Bold" Height="61"/>
+        <Label Content="e" HorizontalAlignment="Left" Margin="161,1,0,0" VerticalAlignment="Top" Foreground="#FF040404" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="855,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="856,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="883,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="o" HorizontalAlignment="Left" Margin="900,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="870,86,0,0" VerticalAlignment="Top" Width="126" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Rectangle HorizontalAlignment="Left" Height="213" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1" Margin="1023,70,0,0"/>
+        <Rectangle HorizontalAlignment="Left" Height="52" Margin="1024,71,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="154" Fill="#FF061729"/>
+        <Label Content="Card ApplePay" HorizontalAlignment="Left" Margin="1051,231,0,0" VerticalAlignment="Top" Width="107" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="w" HorizontalAlignment="Left" Margin="1068,159,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="69" Width="66" FontSize="48"/>
+        <Label Content="15 September &quot;25" HorizontalAlignment="Left" Margin="1040,86,0,0" VerticalAlignment="Top" Width="125" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Daily Task's of this Store are here :" HorizontalAlignment="Left" Margin="182,39,0,0" VerticalAlignment="Top" Width="322" Background="#FF000204" Foreground="White" FontWeight="Bold"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,420,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="69" Margin="0,489,0,0" Stroke="White" VerticalAlignment="Top" Width="156" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,431,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Rectangle HorizontalAlignment="Left" Height="47" Margin="10,500,0,0" Stroke="#FF1F6BC1" VerticalAlignment="Top" Width="45" Fill="#FF1F6BC1"/>
+        <Label Content="Store" HorizontalAlignment="Left" Margin="68,442,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="Help" HorizontalAlignment="Left" Margin="68,511,0,0" VerticalAlignment="Top" Width="77" Background="#FF1F6BC1" Foreground="White" FontWeight="Bold"/>
+        <Label Content="G" HorizontalAlignment="Left" Margin="10,431,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="F" HorizontalAlignment="Left" Margin="9,500,0,0" VerticalAlignment="Top" Foreground="White" FontWeight="Bold" FontFamily="Webdings" Height="47" Width="46" FontSize="36"/>
+        <Label Content="&#xD;&#xA;Sunday Morning , 25 January 2025 " HorizontalAlignment="Left" Margin="598,536,0,0" VerticalAlignment="Top" Width="560" Background="{x:Null}" FontWeight="Bold" Height="86" Foreground="Black" FontSize="24"/>
+        <Label Content="11 : 51 : 32 AM&#xA; " HorizontalAlignment="Left" Margin="565,455,0,0" VerticalAlignment="Top" Width="632" Background="{x:Null}" FontWeight="Bold" Height="138" Foreground="Black" FontSize="80"/>
+        <ListView HorizontalAlignment="Left" Height="477" Margin="181,316,0,0" VerticalAlignment="Top" Width="363" d:ItemsSource="{d:SampleData ItemCount=5}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+    </Grid>
+</Window>
